@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<input type="text" id="price" placeholder="Enter Price">
+	<input type="text" id="qty" placeholder="Enter Quantity">
+	<button type="submit" onclick="clickme()">Submit</button>
+	<div id="ans"></div>
+	<script>
+		function clickme(){
+			let price=Number(document.getElementById("price").value);
+			let qty=Number(document.getElementById("qty").value);
+			let total=price*qty;
+			document.getElementById("ans").innerHTML="Total Cost= "+total;
+		}
+	</script>
+</body>
+</html>
+
+

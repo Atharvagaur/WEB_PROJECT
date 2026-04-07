@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+        .container {
+            width: 95%;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px;
+            background-color: #c6f4fc;
+        }
+
+        .nav {
+            text-align: center;
+            background-color: lightblue;
+            padding: 10px;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: black;
+            margin: 0 20px;
+            padding: 8px 15px;
+        }
+
+        .nav a:hover {
+            background-color: rgb(41, 41, 107);
+        }
+
+        .section {
+            margin: 30px;
+        }
+
+        .section h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 10px;
+        }
+
+        .footer h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .footer {
+            margin: 30px;
+            display: flex;
+            flex-direction: column;
+            padding: 3px;
+        }
+
+        .footer li a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>Atharva Gaur</h1>
+            <p>AI & ML | NLP | Deep Learning | Web Development</p>
+        </div>
+        <div class="nav">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="section" id="about">
+            <h2>About</h2>
+            <p>
+                I am a Computer Science student specializing in Computer Science with specilization in Artificial
+                Intelligence and Machine Learning.
+                I work with Machine Learning, Natural Language Processing, Deep Learning and also have basic knowledge
+                of Web Development and Data Structures.
+            </p>
+        </div>
+        <div class="section" id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>Deep Learning</li>
+                <li>Natural Language Processing (NLP)</li>
+                <li>Transformers</li>
+                <li>Data Structures and Algorithms</li>
+            </ul>
+        </div>
+        <div class="section" id="projects">
+            <h2>Projects</h2>
+            <table>
+                <tr>
+                    <th>Project</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Forest Fire Prediction</td>
+                    <td>Used a Machine Learning model XGboost along with hyper parameter tuning to predict fire risk
+                        based on weather data.</td>
+                </tr>
+                <tr>
+                    <td>Stock Price Prediction</td>
+                    <td>A model made with LSTM to predict the stock price for a particular stock up to a certain time.
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="footer" id="contact">
+            <h2>Contact</h2>
+            <ul>
+                <li>Gmail: atharvagaur7487@gmail.com</li>
+                <li><a href="https://www.linkedin.com/in/atharva-gaur-205a0533a">LinkedIn</li>
+                <li><a href="https://github.com/Atharvagaur">GitHub</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ToDo List</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+        li{
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        $(document).ready(function() {
+            $("li:first").text("Updated");
+            $("#add").click(function() {
+                $("ul").append("<li>New Task</li>");
+            });
+            $("ul").on("click", "li", function() {
+                $(this).toggleClass("completed");
+            });
+        });
+    </script>
+</head>
+<body>
+    <button id="add">Add Task</button>
+    <ul>
+        <li>Task 1</li>
+        <li>Task 2</li>
+        <li>Task 3</li>
+    </ul>
+</body>
+</html>
+

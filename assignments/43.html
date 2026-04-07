@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Z-Index</title>
+<style>
+body{
+  padding:40px;
+}
+.figure{
+  position:relative;
+  width:420px;
+}
+.figure img{
+  width:100%;
+  display:block;
+  position:relative;
+  z-index:1;
+}
+.caption{
+  position:absolute;
+  bottom:0;
+  left:0;
+  width:100%;
+  color:white;
+  padding:12px;
+  background:rgba(0,0,0,0.55);
+  z-index:2;
+  box-sizing:border-box;
+}
+</style>
+</head>
+<body>
+<div class="figure">
+  <img src="Images/product1.jpg" alt="Image">
+  <div class="caption">
+    This is the latest Iphone in Orange color.( This text is displayed on the image using the Z- Index Property)
+  </div>
+</div>
+</body>
+</html>
+
+
+

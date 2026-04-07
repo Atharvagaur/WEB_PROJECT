@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="27.css">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            background: whitesmoke;
+        }
+
+        .box {
+            padding: 20px;
+            width: 350px;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px lightgray;
+            background: white;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 95%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid black;
+            border-radius: 4px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Full Name</label>
+            <input type="text">
+            <label>Email</label>
+            <input type="email">
+            <label>Phone</label>
+            <input type="tel">
+            <label>Subject</label>
+            <select>
+                <option>General</option>
+                <option>Support</option>
+                <option>Feedback</option>
+            </select>
+            <label>Message</label>
+            <textarea></textarea>
+            <label>Attachment</label>
+            <input type="file">
+            <button>Send</button>
+        </form>
+    </div>
+</body>
+
+</html>

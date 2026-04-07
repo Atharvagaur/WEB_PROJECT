@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cards</title>
+<style>
+  .card{
+    position:fixed;
+    top:45%;
+    left:45%;
+    background:white;
+    border:2px solid black;
+    padding:20px;
+    opacity:0;
+    z-index:-1;
+    transition: 0.3s;
+  }
+  .back{
+    position:fixed;
+    inset:0;
+    background: grey;
+    opacity:0;
+    z-index:-1;
+    transition: 0.3s;
+  }
+</style>
+</head>
+<body>
+  <button onclick="openCard('login',event)">Login</button>
+  <button onclick="openCard('signup',event)">Signup</button>
+  <button onclick="openCard('confirm',event)">Confirmation</button>
+  <div id="back" class="back"></div>
+  <div id="login" class="card">Login Card</div>
+  <div id="signup" class="card">Signup Card</div>
+  <div id="confirm" class="card">Confirmation Card</div>
+  <script>
+    let level = 0;
+    function openCard(id,e){
+      e.stopPropagation();                
+      level++;
+      let card = document.getElementById(id);
+      card.style.zIndex = 1000 + level - 1;   
+      card.style.opacity = 1;
+      let bg = document.getElementById("back");
+      bg.style.zIndex = 999;              
+      bg.style.opacity = 1;
+    }
+    document.addEventListener("click",function(e){
+      document.querySelectorAll(".card").forEach(card=>{
+        if(parseInt(card.style.zIndex) >= 1000 && !card.contains(e.target)){
+          card.style.opacity = 0;
+          setTimeout(function(){card.style.zIndex = -1;},300);
+          level = Math.max(0, level-1);
+        }
+      });
+      if(level === 0){
+        let bg = document.getElementById("back");
+        bg.style.opacity = 0;
+        bg.style.zIndex = -1;
+      }
+    });
+  </script>
+</body>
+</html>

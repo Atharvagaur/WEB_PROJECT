@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tooltip ZIndex</title>
+<style>
+  .wrapper{
+    position:relative;
+    margin:80px;
+    height:180px;
+  }
+  .card{ 
+    z-index:10;           
+    width:150px;
+    padding:15px;
+    border:1px solid black;
+    background:white;
+  }
+  .card1{
+    position:absolute;
+     left:0; 
+     top:0; 
+   }
+  .card2{
+    position:absolute; 
+    left:90px; 
+    top:25px;
+    } 
+  .card3{ 
+    position:absolute; 
+    left:180px; 
+    top:50px;
+    }
+  .tooltip{
+    position:absolute; 
+    z-index:20;           
+    top:-30px;
+    left:0;
+    background:black;
+    color:white;
+    padding:4px 8px;
+    display:none;
+    font-size:12px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class=" card card1">
+      Product A
+      <div class="tooltip">Info A</div>
+    </div>
+    <div class="card card2">
+      Product B
+      <div class="tooltip">Info B</div>
+    </div>
+    <div class="card card3">
+      Product C
+      <div class="tooltip">Info C</div>
+    </div>
+  </div>
+  <script>
+    document.querySelectorAll(".card").forEach(function(card){
+      const tip = card.querySelector(".tooltip");
+      card.addEventListener("mouseenter",function(){
+        tip.style.zIndex = 999;
+        tip.style.display = "block";
+      });
+      card.addEventListener("mouseleave",function(){
+        tip.style.display = "none";
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+

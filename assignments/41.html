@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+<style>
+    input{
+      padding:8px;
+      margin:8px;
+      border:2px solid #bbb;
+      border-radius:6px;
+    }
+    .valid{
+        border-color:green;
+    }
+    .invalid{
+        border-color:red;
+    }
+    .icon{
+        margin-left:6px;
+        font-weight:bold;
+    }
+    #error{
+        color:red;
+        font-size:14px;
+    }
+</style>
+</head>
+<body>
+    <h2>Register</h2>
+    <form id="form">
+    Email:<br>
+    <input type="text" id="email">
+    <span id="emailicon" class="icon"></span><br>
+    Password:<br>
+    <input type="password" id="password">
+    <div id="error"></div><br>
+    <button type="submit">Submit</button>
+    </form>
+<script>
+    const email = document.getElementById("email");
+    const pass  = document.getElementById("password");
+    const icon  = document.getElementById("emailicon");
+    const err   = document.getElementById("error");
+    email.addEventListener("input", ()=>{
+        let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if(pattern.test(email.value)){
+            email.classList.add("valid");
+            email.classList.remove("invalid");
+            icon.textContent = "Valid";
+            icon.style.color = "green";
+        }
+        else{
+            email.classList.add("invalid");
+            email.classList.remove("valid");
+            icon.textContent = "Invalid";
+            icon.style.color = "red";
+        }
+    });
+    pass.addEventListener("input", ()=>{
+        let v = pass.value;
+        if(v.length < 8){
+            err.textContent = "Password must be at least 8 characters";
+            pass.classList.add("invalid");
+            pass.classList.remove("valid");
+        }
+        else if(!/[A-Z]/.test(v)){
+            err.textContent = "Add at least one uppercase letter";
+            pass.classList.add("invalid");
+            pass.classList.remove("valid");
+        }
+        else if(!/[0-9]/.test(v)){
+            err.textContent = "Add at least one number";
+            pass.classList.add("invalid");
+            pass.classList.remove("valid");
+        }
+        else{
+            err.textContent = "";
+            pass.classList.add("valid");
+            pass.classList.remove("invalid");
+        }
+    });
+    document.getElementById("form").addEventListener("submit", (e)=>{
+        if(!email.classList.contains("valid") ||!pass.classList.contains("valid")
+        ){
+            e.preventDefault();
+            alert("Fix errors before submitting");
+        }
+    });
+</script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+<h2>Registration Form</h2>
+<form id="regForm">
+    Username: <input type="text" id="username"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Password: <input type="password" id="password"><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+<script>
+document.getElementById("regForm").addEventListener("submit", function(e) {
+    let user = document.getElementById("username");
+    let email = document.getElementById("email");
+    let pass = document.getElementById("password");
+    e.preventDefault();
+    if(user.value === ""){
+        user.focus();
+        return;
+    }
+
+    if(email.value === ""){
+        email.focus();
+        return;
+    }
+
+    if(pass.value === ""){
+        pass.focus();
+        return;
+    }
+    alert("Form submitted successfully!");
+});
+</script>
+</body>
+</html>
+
+

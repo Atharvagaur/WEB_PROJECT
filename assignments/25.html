@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="25.css">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            background: linear-gradient(#e66465, #9198e5);
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px;
+            width: 320px;
+            border-radius: 8px;
+            box-shadow: 5px 10px 15px black;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 12px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #2a5298;
+            box-shadow: 0 0 8px;
+        }
+
+        .forgot {
+            text-align: right;
+            margin-bottom: 15px;
+        }
+
+        .forgot a {
+            text-decoration: none;
+            color: #2a5298;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #2a5298;
+            color: #fff;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #1e3c72;
+            box-shadow: 0 0 10px #2a5298;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Login</h2>
+        <form>
+            <div class="input">
+                <input type="text" placeholder="Username or Email" required>
+            </div>
+            <div class="input">
+                <input type="password" placeholder="Password" required>
+            </div>
+            <div class="forgot">
+                <a href="25.html">Forgot Password?</a>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

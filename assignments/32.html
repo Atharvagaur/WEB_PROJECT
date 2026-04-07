@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+</head>
+<body>
+    <p id="status" style="background: gray; width: 100px; height: 50px; align-content: center;">Status: Offline</p>
+    <button onclick="clickme()">Go Online</button>
+    <script>
+        function clickme() {
+            let p = document.getElementById("status");
+            p.innerHTML = "Status: Online";
+            p.style.background = "green";
+        }
+    </script>
+</body>
+</html>
+
+
+

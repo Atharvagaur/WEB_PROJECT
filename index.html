@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web Project</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&family=JetBrains+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            color: #d6e8ff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #020818, #051a3e);
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 80px;
+            font-size: 32px;
+            color: #c8e8ff;
+        }
+
+        .container {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            margin: 20px;
+            padding: 40px 60px;
+            background: #041538;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #90c8ff;
+            font-size: 18px;
+            font-weight: 500;
+            border: 1px solid rgba(99, 179, 255, 0.2);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            transition: 0.25s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            background: #071e4a;
+            color: #c8e8ff;
+        }
+
+        .box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .box1 {
+            font-size: 14px;
+            width: 260px;
+            padding: 20px;
+            background: #041538;
+            color: #c8e8ff;
+            border-radius: 10px;
+            border: 1px solid rgba(99, 179, 255, 0.2);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            text-align: left;
+            line-height: 1.6;
+            transition: 0.25s;
+        }
+
+        .box1:hover {
+            transform: translateY(-5px);
+            background: #071e4a;
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            color: #90c8ff;
+            font-size: 16px;
+        }
+
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .footer-content p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer {
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Web Development Tutorials</h1>
+    <p class="subtitle">Click a topic to start learning.</p>
+    <div class="container">
+        <a href="index.html" class="card">HTML</a>
+        <a href="css.html" class="card">CSS</a>
+        <a href="js.html" class="card">JAVASCRIPT</a>
+        <a href="jquery.html" class="card">JQUERY</a>
+    </div>
+    <div class="box">
+        <div class="box1">
+            <h3>HTML</h3>
+            HTML (HyperText Markup Language) is the backbone of every webpage. It defines the structure
+            and layout of content using elements like headings, paragraphs, links, and images. HTML is not a programming
+            language, but it provides the foundation on which CSS and JavaScript operate.
+        </div>
+        <div class="box1">
+            <h3>CSS</h3>
+            CSS (Cascading Style Sheets) is used to design and style web pages. It controls colors,
+            layouts, fonts, spacing, and responsiveness. With CSS, we can transform a basic HTML structure into a
+            visually appealing and user-friendly interface.
+        </div>
+        <div class="box1">
+            <h3>JavaScript</h3>
+            JavaScript is a programming language that adds interactivity to websites. It allows developers
+            to create dynamic content, handle user input, manipulate the DOM, and build real-time features like form
+            validation, animations, and API interactions.
+        </div>
+        <div class="box1">
+            <h3>JQuery</h3>
+            jQuery is a lightweight JavaScript library that simplifies DOM manipulation, event handling,
+            and animations. It reduces the amount of code needed to perform common tasks and makes it easier to build
+            interactive web applications.
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <p><strong>Name:</strong> Atharva Gaur</p>
+            <p><strong>Email:</strong>
+                <a href="mailto:atharvagaur7487@gmail.com" style="color: #90c8ff;">atharvagaur7487@gmail.com</a>
+            </p>
+            <p><strong>Address:</strong> VIT Vellore, Tamil Nadu</p>
+        </div>
+    </footer>
+</body>
+
+</html>

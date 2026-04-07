@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Assignments</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <span class="menu-btn" onclick="toggleSidebar()">☰</span>
+        <a href="main.html">HOME</a>
+        <a href="index.html">HTML</a>
+        <a href="css.html">CSS</a>
+        <a href="js.html">JAVASCRIPT</a>
+        <a href="jquery.html">JQUERY</a>
+    </div>
+    <div class="container">
+        <div class="sidebar" id="sidebar">
+            <h3>CSS Assignments</h3>
+            <ul>
+                <li onclick="loadPage('assignments/15.html')">Assignment 15</li>
+                <li onclick="loadPage('assignments/16.html')">Assignment 16</li>
+                <li onclick="loadPage('assignments/17.html')">Assignment 17</li>
+                <li onclick="loadPage('assignments/18.html')">Assignment 18</li>
+                <li onclick="loadPage('assignments/19.html')">Assignment 19</li>
+                <li onclick="loadPage('assignments/21.html')">Assignment 21</li>
+                <li onclick="loadPage('assignments/22.html')">Assignment 22</li>
+                <li onclick="loadPage('assignments/23.html')">Assignment 23</li>
+                <li onclick="loadPage('assignments/24.html')">Assignment 24</li>
+                <li onclick="loadPage('assignments/25.html')">Assignment 25</li>
+                <li onclick="loadPage('assignments/26.html')">Assignment 26</li>
+                <li onclick="loadPage('assignments/27.html')">Assignment 27</li>
+            </ul>
+        </div>
+        <div class="main">
+            <h1>CSS Tutorials</h1>
+            <p>Pick an assignment from the sidebar to start learning key topics and concepts.</p>
+            <h2>Code</h2>
+            <pre><code id="code" class="language-html"></code></pre>
+            <h2>Interactive Output</h2>
+            <iframe id="frame"></iframe>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-content">
+            <p><strong>Name:</strong> Atharva Gaur</p>
+            <p><strong>Email:</strong>
+                <a href="mailto:atharvagaur7487@gmail.com" style="color: #90c8ff;">atharvagaur7487@gmail.com</a>
+            </p>
+            <p><strong>Address:</strong> VIT Vellore, Tamil Nadu</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+</body>
+
+</html>

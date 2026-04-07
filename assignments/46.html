@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toggle Paragraph</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $("#toggle").click(function() {
+                $("#para").toggle();
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <button id="toggle">Paragraph</button>
+    <p id="para">
+        This paragraph will toggle when the button is clicked.
+    </p>
+</body>
+</html>

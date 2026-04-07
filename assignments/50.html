@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Fade on Hover</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .container {
+            width: 300px;
+            border: 2px solid;
+            padding: 10px;
+        }
+        .container img {
+            width: 100%;
+            transition: opacity 0.3s;
+        }
+    </style>
+    <script>
+        $(document).ready(function() {
+            $(".container").mouseenter(function() {
+                $(this).find("img").css("opacity", "0.5");
+            });
+            $(".container").mouseleave(function() {
+                $(this).find("img").css("opacity", "1");
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <p>This is a sample image with hover effect.</p>
+        <img src="Images/product1.jpg" alt="Sample Image">
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Tooltip</title>
+<style>
+    body{
+        padding:40px;
+    }
+    #product{
+        width:250px;
+        cursor:pointer;
+    }
+    #tooltip{
+      position:fixed;
+      display:none;
+      background:black;
+      color:whitesmoke;
+      padding:8px;
+      border-radius:6px;
+    }
+</style>
+</head>
+<body>
+    <h2></h2>
+    <img id="product"src="Images\product2.jpg"alt="Product">
+    <div id="tooltip">
+        <b>Laptop</b><br>
+        Price: $1299<br>
+        32GB RAM, 1TB SSD, NVIDIA RTX 4090 GPU
+    </div>
+    <script>
+        const img = document.getElementById("product");
+        const tip = document.getElementById("tooltip");
+        img.addEventListener("mouseover", ()=>{
+            tip.style.display = "block";
+        });
+        img.addEventListener("mouseout", ()=>{
+            tip.style.display = "none";
+        });
+        img.addEventListener("mousemove", (e)=>{
+            tip.style.left = (e.clientX+10) + "px";
+            tip.style.top  = (e.clientY+10) + "px";
+        });
+    </script>
+</body>
+</html>
+
+
+

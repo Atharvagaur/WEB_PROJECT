@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<input type="text" id="name" placeholder="Enter your name">
+	<button onclick="clickme()">Submit</button>
+	<div id="result"></div>
+	<script>
+		function clickme(){
+			document.getElementById('result').innerHTML = 'Hello '+document.getElementById('name').value+', Welcome!';
+		}
+	</script>
+</body>
+</html>
+
+
+

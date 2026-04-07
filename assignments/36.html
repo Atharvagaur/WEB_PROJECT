@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Exam Registration</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<h2>Online Examination Registration</h2>
+<form id="examForm">
+    <label>Student Name:</label><br>
+    <input type="text" id="name"><br>
+    <div id="nameError" class="error"></div><br>
+    <label>Email:</label><br>
+    <input type="email" id="email"><br>
+    <div id="emailError" class="error"></div><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male<br>
+    <input type="radio" name="gender" value="female"> Female<br>
+    <input type="radio" name="gender" value="other"> Other<br>
+    <div id="genderError" class="error"></div><br>
+
+    <label>Subjects Interested:</label><br>
+    <input type="checkbox" name="subject" value="maths"> Maths<br>
+    <input type="checkbox" name="subject" value="physics"> Physics<br>
+    <input type="checkbox" name="subject" value="chemistry"> Chemistry<br>
+    <div id="subjectError" class="error"></div><br>
+
+    <input type="checkbox" id="declaration">
+    I declare that the information provided is correct.<br>
+    <div id="declarationError" class="error"></div><br>
+    <button type="submit">Register</button>
+</form>
+<script>
+document.getElementById("examForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const gender = document.querySelector('input[name="gender"]:checked');
+    const subjects = document.querySelectorAll('input[name="subject"]:checked');
+    const declaration = document.getElementById("declaration").checked;
+
+    document.getElementById("nameError").textContent = "";
+    document.getElementById("emailError").textContent = "";
+    document.getElementById("genderError").textContent = "";
+    document.getElementById("subjectError").textContent = "";
+    document.getElementById("declarationError").textContent = "";
+    let isValid = true;
+    if (name === "") {
+        document.getElementById("nameError").textContent = "Name is required";
+        isValid = false;
+    }
+    if (email === "") {
+        document.getElementById("emailError").textContent = "Email is required";
+        isValid = false;
+    }
+    if (!gender) {
+        document.getElementById("genderError").textContent = "Please select your gender";
+        isValid = false;
+    }
+    if (subjects.length === 0) {
+        document.getElementById("subjectError").textContent = "Select at least one subject";
+        isValid = false;
+    }
+    if (!declaration) {
+        document.getElementById("declarationError").textContent = "You must accept the declaration";
+        isValid = false;
+    }
+    if (isValid) {
+        alert("Registration Successful!");
+    }
+});
+</script>
+</body>
+</html>

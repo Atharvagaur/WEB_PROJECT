@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Registration</title>
+</head>
+<body>
+    <form id="registrationForm">
+        <input type="text" id="name" placeholder="Full Name"><br>
+        <input type="email" id="email" placeholder="Email"><br>
+        <input type="password" id="password" placeholder="Password (min 8 chars)"><br>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password"><br>
+        <input type="number" id="age" placeholder="Age"><br><br>
+        <button type="submit">Register</button>
+    </form>
+    <script>
+        function validateForm(event) {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            const age = document.getElementById('age').value;
+
+            if (name==="" || email==="" || password==="" || confirmPassword==="" || age===""){
+                alert("All fields are required");
+                event.preventDefault();
+                return;
+            }
+            if (password.length < 8) {
+                alert("Password must be at least 8 characters long");
+                event.preventDefault();
+                return;
+            }
+            if (password !== confirmPassword) {
+                alert("Passwords do not match");
+                event.preventDefault();
+                return;
+            }
+            if (age < 18) {
+                alert("Age must be at least 18");
+                event.preventDefault();
+                return;
+            }
+        }
+        const form = document.getElementById('registrationForm');
+        form.addEventListener('submit', validateForm);
+    </script>
+</body>
+</html>

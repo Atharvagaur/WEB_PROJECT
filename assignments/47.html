@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallary</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        body {
+            text-align: center;
+        }
+        #mainimg{
+            width: 400px;
+            height: 300px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        .thumbnails img {
+            width: 100px;
+            height: 75px;
+            margin: 5px;
+            cursor: pointer;
+            object-fit: cover;
+            border: 2px solid;
+        }
+        .thumbnails img:hover {
+            border: 2px solid black;
+        }
+    </style>
+    <script>
+        $(document).ready(function() {
+            $(".thumbnails img").click(function() {
+                var newSrc = $(this).attr("src");
+                $("#mainimg").fadeOut(300, function() {
+                    $(this).attr("src", newSrc).fadeIn(300);
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <h2>Image Gallary</h2>
+    <img id="mainimg" src="Images/product1.jpg" alt="Main Image">
+    <div class="thumbnails">
+        <img src="Images/product1.jpg" alt="thumb1">
+        <img src="Images/product2.jpg" alt="thumb2">
+        <img src="Images/product3.jpg" alt="thumb3">
+    </div>
+</body>
+</html>
+
+

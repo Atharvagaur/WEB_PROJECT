@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>VTOP Login</title>
+    <style>
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<form id="checkoutform">
+    <input type="text" id="username" placeholder="Username"><br>
+    <div id="usernameError" class="error"></div><br>
+
+    <input type="password" id="password" placeholder="Password"><br>
+    <div id="passwordError" class="error"></div><br>
+
+    <label>Login Type:</label><br>
+    <input type="radio" name="login" value="student">Student<br>
+    <input type="radio" name="login" value="faculty">Faculty<br>
+    <input type="radio" name="login" value="parents">Parents<br>
+    <div id="loginError" class="error"></div><br>
+
+    <button type="submit">Login</button>
+</form>
+<script>
+function validateForm(event) {
+    event.preventDefault();
+    const username = document.getElementById('username').value.trim();
+    const password = document.getElementById('password').value.trim();
+    const loginType = document.querySelector('input[name="login"]:checked');
+    document.getElementById("usernameError").textContent = "";
+    document.getElementById("passwordError").textContent = "";
+    document.getElementById("loginError").textContent = "";
+    let isValid = true;
+    if (username === "") {
+        document.getElementById("usernameError").textContent = "Username is required";
+        isValid = false;
+    }
+    if (password === "") {
+        document.getElementById("passwordError").textContent = "Password is required";
+        isValid = false;
+    }
+    if (!loginType) {
+        document.getElementById("loginError").textContent = "Please select login type";
+        isValid = false;
+    }
+    if (isValid) {
+        if (username === "admin" && password === "1234") {
+            window.location.href = "dashboard.html?user=" + encodeURIComponent(username);
+
+        } else {
+            document.getElementById("passwordError").textContent = "Invalid username or password";
+        }
+    }
+}
+document.getElementById('checkoutform').addEventListener('submit', validateForm);
+</script>
+</body>
+</html>
+

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+    input{
+        padding:8px;
+        margin:8px 0;
+        border:2px solid skyblue;
+        border-radius:6px;
+    }
+    input.focused{
+        border-color:darkblue;
+        box-shadow:0 0 6px rgba(0,123,255,0.5);
+    }
+</style>
+</head>
+<body>
+<h2>Login Form</h2>
+<form>
+    Username:<br>
+    <input type="text" id="username"><br>
+    Password:<br>
+    <input type="password" id="password"><br><br>
+    <button type="submit">Login</button>
+</form>
+<script>
+    const user = document.getElementById("username");
+    const pass = document.getElementById("password");
+    user.addEventListener("keydown", function(e){
+        if(e.key === "Enter" && user.value !== ""){
+            e.preventDefault();
+            pass.focus();
+        }
+    });
+    user.addEventListener("blur", function(){
+        if(user.value !== ""){
+            pass.focus();
+        }
+    });
+    document.querySelectorAll("input").forEach(input=>{
+        input.addEventListener("focus", ()=> input.classList.add("focused"));
+        input.addEventListener("blur", ()=> input.classList.remove("focused"));
+    });
+</script>
+</body>
+</html>
